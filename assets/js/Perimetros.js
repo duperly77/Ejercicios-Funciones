@@ -53,10 +53,7 @@ function perimetrotrapecio() {
 }
 function perimetrocirculo(){
     let radio = parseFloat(document.getElementById("radio").value); 
-    if(radio === "")
-    alert("Por favor ingrese el radio");
-    return
-    let operacion = 2* Math.PI * parseFloat(radio);
+    let operacion = 2 * Math.PI * parseFloat(radio);
     alert("El perimetro del circulo es: " + operacion);
 }
 
@@ -129,10 +126,7 @@ function areatrapecio() {
  * Area circulo
  */
 function areacirculo(){
-    let radio = parseFloat(document.getElementById("radio").value);
-    if(radio === "")
-    alert("Por favor ingrese el radio");
-    return
-    let resultado = Math.PI * Math.pow(radio,2);
+    let radio = parseFloat(document.getElementById("r_circulo").value);
+    let resultado = Math.PI * (radio**2);
     alert("El area del circulo es: " + resultado);
 }
