@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Figuras Planas</title>
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+
+      <a class="navbar-brand" href="Index.html">Geometría</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Perímetros</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#peri-triangulo">Triángulo</a></li>
+              <li><a class="dropdown-item" href="#peri-paralelogramo">Paralelogramo</a></li>
+              <li><a class="dropdown-item" href="#peri-rectangulo">Rectángulo</a></li>
+              <li><a class="dropdown-item" href="#peri-cuadrado">Cuadrado</a></li>
+              <li><a class="dropdown-item" href="#peri-rombo">Rombo</a></li>
+              <li><a class="dropdown-item" href="#peri-cometa">Cometa</a></li>
+              <li><a class="dropdown-item" href="#peri-trapecio">Trapecio</a></li>
+              <li><a class="dropdown-item" href="#peri-circulo">Círculo</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Áreas</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#area-triangulo">Triángulo</a></li>
+              <li><a class="dropdown-item" href="#area-paralelogramo">Paralelogramo</a></li>
+              <li><a class="dropdown-item" href="#area-rectangulo">Rectángulo</a></li>
+              <li><a class="dropdown-item" href="#area-cuadrado">Cuadrado</a></li>
+              <li><a class="dropdown-item" href="#area-rombo">Rombo</a></li>
+              <li><a class="dropdown-item" href="#area-cometa">Cometa</a></li>
+              <li><a class="dropdown-item" href="#area-trapecio">Trapecio</a></li>
+              <li><a class="dropdown-item" href="#area-circulo">Círculo</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Volúmenes</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="Figuras_solidas.html#vol-cubo">Cubo</a></li>
+              <li><a class="dropdown-item" href="Figuras_solidas.html#vol-cilindro">Cilindro</a></li>
+              <li><a class="dropdown-item" href="Figuras_solidas.html#vol-esfera">Esfera</a></li>
+              <li><a class="dropdown-item" href="Figuras_solidas.html#vol-cono">Cono</a></li>
+              <li><a class="dropdown-item" href="Figuras_solidas.html#vol-paralelepipedo">Paralelepípedo</a></li>
+            </ul>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <main class="container mt-4">
+
+    <h2 class="text-center mb-4">Perímetros</h2>
+
+    <div class="row justify-content-center text-center g-4">
+
+      <div id="peri-triangulo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/Triangulo.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Triángulo</h5>
+
+            <input type="number" class="form-control mb-2" id="LadoA" placeholder="Lado A">
+            <input type="number" class="form-control mb-2" id="LadoB" placeholder="Lado B">
+            <input type="number" class="form-control mb-3" id="LadoC" placeholder="Lado C">
+
+            <button onclick="perimetrotriangulo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="peri-paralelogramo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/paralelogramo.jfif" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Paralelogramo</h5>
+
+            <input type="number" class="form-control mb-2" id="lado1" placeholder="Lado a">
+            <input type="number" class="form-control mb-3" id="lado2" placeholder="Lado b">
+
+            <button onclick="perimetroparalelogramo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="peri-rectangulo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/rectangulo.jfif" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Rectángulo</h5>
+
+            <input type="number" class="form-control mb-2" id="lado3" placeholder="Lado A">
+            <input type="number" class="form-control mb-3" id="lado4" placeholder="Lado B">
+
+            <button onclick="perimetrorectangulo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="peri-cuadrado" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/cuadrado.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cuadrado</h5>
+
+            <input type="number" class="form-control mb-3" id="ladoA" placeholder="Lado">
+
+            <button onclick="perimetrocuadrado()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="peri-rombo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/rombo.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Rombo</h5>
+
+            <input type="number" class="form-control mb-3" id="ladox" placeholder="Lado">
+
+            <button onclick="perimetrorombo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="peri-cometa" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/cometa.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cometa</h5>
+
+            <input type="number" class="form-control mb-2" id="ladoy" placeholder="Lado A">
+            <input type="number" class="form-control mb-3" id="ladoz" placeholder="Lado B">
+
+            <button onclick="perimetrocometa()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="peri-trapecio" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/trapecio.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Trapecio</h5>
+
+            <input type="number" class="form-control mb-2" id="ladoe" placeholder="Lado d">
+            <input type="number" class="form-control mb-3" id="ladof" placeholder="Lado b">
+            <input type="number" class="form-control mb-2" id="ladog" placeholder="Lado a">
+            <input type="number" class="form-control mb-3" id="ladoh" placeholder="Lado c">
+
+            <button onclick="perimetrotrapecio()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="peri-circulo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/circulo.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Círculo</h5>
+
+            <input type="number" class="form-control mb-3" id="radio" placeholder="Radio">
+
+            <button onclick="perimetrocirculo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+    <h2 class="text-center mt-5 mb-4">Áreas</h2>
+
+    <div class="row justify-content-center text-center g-4">
+
+      <div id="area-triangulo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/Triangulo.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Triángulo</h5>
+
+            <input type="number" class="form-control mb-2" id="base" placeholder="Base">
+            <input type="number" class="form-control mb-3" id="altura" placeholder="Altura">
+
+            <button onclick="areatriangulo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="area-paralelogramo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/paralelogramo.jfif" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Paralelogramo</h5>
+
+            <input type="number" class="form-control mb-2" id="base1" placeholder="Base">
+            <input type="number" class="form-control mb-3" id="altura1" placeholder="Altura">
+
+            <button onclick="areaparalelogramo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="area-rectangulo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/rectangulo.jfif" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Rectángulo</h5>
+
+            <input type="number" class="form-control mb-2" id="base2" placeholder="Lado A">
+            <input type="number" class="form-control mb-3" id="altura2" placeholder="Lado B">
+
+            <button onclick="arearectangulo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="area-cuadrado" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/cuadrado.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cuadrado</h5>
+
+            <input type="number" class="form-control mb-3" id="ladoB" placeholder="Lado">
+
+            <button onclick="areacuadrado()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="area-rombo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/rombo.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Rombo</h5>
+
+            <input type="number" class="form-control mb-2" id="diagonalmayor" placeholder="Diagonal mayor">
+            <input type="number" class="form-control mb-3" id="diagonalmenor" placeholder="Diagonal menor">
+
+            <button onclick="arearombo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="area-cometa" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/cometa.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cometa</h5>
+
+            <input type="number" class="form-control mb-2" id="diagonalmayor1" placeholder="Diagonal mayor">
+            <input type="number" class="form-control mb-3" id="diagonalmenor1" placeholder="Diagonal menor">
+
+            <button onclick="areacometa()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="area-trapecio" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/trapecio.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Trapecio</h5>
+
+            <input type="number" class="form-control mb-2" id="base_mayor" placeholder="Base mayor">
+            <input type="number" class="form-control mb-3" id="base_menor" placeholder="Base menor">
+            <input type="number" class="form-control mb-2" id="altura3" placeholder="Altura">
+
+            <button onclick="areatrapecio()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="area-circulo" class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem">
+          <img src="images/circulo.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Círculo</h5>
+
+            <input type="number" class="form-control mb-3" id="area-circulo" placeholder="Radio">
+
+            <button onclick="areacirculo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/Perimetros.js"></script>
+</body>
+</html>
